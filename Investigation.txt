@@ -1,0 +1,20 @@
+1. Co się zmieni po wyłączeniu bUsePawnControlRotation na kamerze i ramieniu?
+
+Po wyłączeniu tej opcji na obu komponentach mysz przestanie bezpośrednio
+obracać widok wokół postaci. Ramię zachowa obrót względem postaci, więc
+kamera będzie skręcała razem z nią, gdy postać obróci się w kierunku ruchu.
+W tym projekcie mysz nadal zmienia obrót kontrolera, z którego Move wyznacza
+kierunek ruchu. Po przesunięciu myszy klawisz W może więc skierować postać
+w inną stronę, niż wskazuje kamera.
+
+Takie ustawienie przydaje się np. w grze wyścigowej, gdy kamera ma stale
+podążać za tyłem pojazdu, a kierunek jazdy wynika z jego ustawienia.
+
+2. Co się zmieni po usunięciu modyfikatora Negate z osi Y myszy?
+
+W porównaniu z ustawieniem z instrukcji kierunek patrzenia w pionie się
+odwróci. Ruch myszy do przodu skieruje wzrok w dół, a przyciągnięcie myszy
+do siebie skieruje go w górę. Ruch w poziomie pozostanie bez zmian.
+
+Tak działa opcja odwróconej osi Y. W symulatorze lotu odpowiada ona
+przyciągnięciu drążka do siebie, aby unieść nos samolotu.
